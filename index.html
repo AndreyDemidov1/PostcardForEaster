@@ -1,0 +1,184 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пасхальный Фестиваль 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor"></div>
+
+    <!-- <header>
+        <div class="logo">Easter<span>2026</span></div>
+        <div class="header-right">
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#traditions">Традиции</a></li>
+                    <li><a href="#dyeing">Окрашивание</a></li>
+                    <li><a href="#recipes">Рецепты</a></li>
+                    <li><a href="#diy">Декор</a></li>
+                </ul>
+            </nav>
+            <button class="btn-cta" onclick="document.getElementById('egg').scrollIntoView({behavior: 'smooth'})">Открыть подарок</button>
+        </div>
+    </header> -->
+
+    <header>
+        <div class="logo">Easter<span>2026</span></div>
+        <div class="header-right">
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">☰</label>
+            <div class="menu-container">
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#traditions">Традиции</a></li>
+                        <li><a href="#dyeing">Окрашивание</a></li>
+                        <li><a href="#recipes">Рецепты</a></li>
+                        <li><a href="#diy">Декор</a></li>
+                    </ul>
+                </nav>
+                <button class="btn-cta"
+                    onclick="document.getElementById('egg').scrollIntoView({behavior: 'smooth'})">Открыть подарок</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="floating-elements">
+            <!-- 12 плавающих элементов (будут позиционированы скриптом) -->
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text-main">
+                <span class="badge">До праздника осталось:</span>
+                <div id="countdown" class="countdown-timer">
+                    <div class="time-block"><span id="days">00</span><label>дней</label></div>
+                    <div class="time-block"><span id="hours">00</span><label>часов</label></div>
+                    <div class="time-block"><span id="minutes">00</span><label>мин</label></div>
+                </div>
+                <h1>Время весенних <br><span class="highlight">чудес</span></h1>
+                <p>Традиции, которые объединяют поколения. <br>Узнайте секреты идеальной Пасхи 2026.</p>
+            </div>
+
+            <div class="card-container">
+                <div class="egg-wrapper" id="egg">
+                    <div class="egg-part top"><div class="pattern"></div></div>
+                    <div class="egg-part bottom"><div class="pattern"></div></div>
+                    <div class="message" id="message">
+                        <h2>Христос Воскресе!</h2>
+                        <div class="icons-row"><span>🐣</span><span>🌸</span><span>🐰</span></div>
+                        <p>Желаем мира вашему дому!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">Листай вниз</div>
+    </section>
+
+    <!-- Добавленная секция традиций -->
+    <section id="traditions" class="info-section">
+        <h2 class="section-title">Вековые Традиции</h2>
+        <div class="grid">
+            <div class="info-card">
+                <img src="images/cerkov.jpg" alt="Церковь">
+                <h3>Богослужение</h3>
+                <p>Пасхальная ночь полна торжества. Традиционный крестный ход символизирует шествие навстречу воскресшему Спасителю.</p>
+            </div>
+            <div class="info-card">
+                <img src="images/passover-holy-fire.jpg" alt="Благодатный огонь">
+                <h3>Благодатный огонь</h3>
+                <p>Чудо, которое ждут миллионы верующих по всему миру в Храме Гроба Господня в Иерусалиме.</p>
+            </div>
+            <div class="info-card">
+                <img src="images/family-dinner.webp" alt="Семейный ужин">
+                <h3>Семейный ужин</h3>
+                <p>Время, когда за одним столом собираются все поколения, чтобы разделить радость праздника и вкус кулича.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="dyeing" class="info-section">
+        <h2 class="section-title">Натуральные красители</h2>
+        <div class="dye-grid">
+            <div class="dye-card" style="--color: #ff9e80;">
+                <div class="dye-step">01</div>
+                <h3>Луковая шелуха</h3>
+                <p>Классика. Дает оттенки от золотистого до насыщенно-терракотового. Варить 30-40 мин.</p>
+            </div>
+            <div class="dye-card" style="--color: #fff176;">
+                <div class="dye-step">02</div>
+                <h3>Куркума</h3>
+                <p>Для ярко-желтых «солнечных» яиц. Добавьте 2 ст.л. куркумы в кипящую воду с уксусом.</p>
+            </div>
+            <div class="dye-card" style="--color: #90caf9;">
+                <div class="dye-step">03</div>
+                <h3>Краснокочанная капуста</h3>
+                <p>Магия: синий цвет! Замочите вареные яйца в отваре капусты на 3-5 часов.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="recipes" class="info-section alternate">
+        <h2 class="section-title">Праздничное меню</h2>
+        <div class="recipe-grid">
+            <div class="recipe-box">
+                <img src="images/pasha.webp" alt="Пасха">
+                <span class="tag">Легко</span>
+                <div class="recipe-info">
+                    <h3>Творожная Пасха</h3>
+                    <p>Нежнейший десерт с цукатами и миндалем. Без выпечки.</p>
+                </div>
+            </div>
+            <div class="recipe-box">
+                <img src="images/kulich.png" alt="Кулич">
+                <span class="tag">Профи</span>
+                <div class="recipe-info">
+                    <h3>Царский Кулич</h3>
+                    <p>На коньяке и желтках. Самое воздушное тесто в мире.</p>
+                </div>
+            </div>
+            <div class="recipe-box">
+                <img src="images/kroliki.avif" alt="Печенье">
+                <span class="tag">Для детей</span>
+                <div class="recipe-info">
+                    <h3>Пасхальные кролики</h3>
+                    <p>Имбирные пряники, которые обожают дети. Веселый декор!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="diy" class="info-section">
+        <div class="diy-banner">
+            <div class="diy-text">
+                <h2>Декор своими руками</h2>
+                <p>Создайте уют: от гнезд из веток до минималистичных венков на дверь.</p>
+                <div class="diy-list">
+                    <div class="diy-item">🌿 <span>Венки из вербы и эвкалипта</span></div>
+                    <div class="diy-item">🎨 <span>Роспись яиц маркерами в стиле зендудл</span></div>
+                    <div class="diy-item">🧵 <span>Подставки для яиц из фетра</span></div>
+                </div>
+            </div>
+            <div class="diy-visual">
+                <img src="images/diy.png" alt="Декор">
+                <img src="images/chicken.jpg" alt="Декор">
+                <img src="images/venok_and_bird.jpg" alt="Декор">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">Easter<span>2026</span></div>
+            <p>Пусть этот светлый праздник принесет вам мир и вдохновение.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
